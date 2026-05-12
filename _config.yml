@@ -1,0 +1,45 @@
+# If this repository is published at https://USER.github.io/blog, keep baseurl as "/blog".
+# If it is published at https://USER.github.io or behind a custom domain, change baseurl to "".
+title: "Qiaogun"
+description: "hi"
+lang: "zh-CN"
+timezone: "Asia/Tokyo"
+
+url: ""
+baseurl: "/blog"
+
+permalink: /:year/:month/:day/:title/
+markdown: kramdown
+highlighter: rouge
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+author:
+  name: "Qiaogun"
+  email: ""
+
+nav:
+  - title: "首页"
+    url: /
+  - title: "归档"
+    url: /archive/
+  - title: "关于"
+    url: /about/
+
+defaults:
+  - scope:
+      path: ""
+      type: "posts"
+    values:
+      layout: post
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - .bundle
+  - .github
